@@ -115,3 +115,20 @@ In dem terminal Fenster, `Ctrl+c`, danach mit `y` bestätigen.
 1. Update der Notebooks mit mehr comments und Text, Bezug SB 03 komplett
 2. Füge ein Notebook zur Hyperparameteroptimierung hinzu (Bezug erster Teil SB
    04 bis einschließlich 4.2)
+
+## Fehler in Altklausuren markieren
+
+Fehler in Musterlösung oder Aufgabenstellung stehen direkt unter dem betroffenen
+Bild in einer roten Box, falsch in `.crd` (rot), richtig in `.ctl` (türkis):
+
+```markdown
+::: {.callout-important title="Fehler in der Musterlösung"}
+- **Drittletzte Zeile**
+  - Falsch: [$1-0.33=0.67$]{.crd}
+  - Richtig: [$1-\frac{5}{9}=0.44$]{.ctl}
+:::
+```
+
+Für Fehler in der Aufgabe lautet der Titel `Fehler in der Aufgabenstellung`.
+Inhalte, die wörtlich dem Studienbrief entsprechen, werden nicht als Fehler
+markiert, da danach bewertet wird.
